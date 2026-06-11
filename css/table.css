@@ -1,0 +1,44 @@
+body{
+    background-color: lightsalmon;
+}
+p{
+    font-size: 50px;
+    color: aqua;
+}
+table{
+    border: double 5px red;
+    font-size: 24px;
+    width: 50%;
+    border-collapse: collapse;
+}
+th,td{
+    border: solid 2px gold;
+width: 25%;
+height: 1cm;
+}
+tr:hover{
+    background-color: antiquewhite;
+}
+td:hover{
+    cursor: pointer;
+    text-align: center;
+    font-weight: 900;
+    font-size: 1.2em;
+    text-transform: uppercase;
+    background-image: url(https://media.tenor.com/UZswyok8T-oAAAAM/pride-rainbow.gif);
+}
+tr:nth-child(odd){
+    background-color: lightskyblue;
+}
+.ss{
+    border: dotted red;
+    text-align: right;
+    vertical-align: bottom;
+}
+caption{
+    text-transform: uppercase;
+    font-size: 1.5em;
+    font-weight: 900;
+    font-family: cursive;
+    background: linear-gradient(to left Red, Orange, Yellow, Green, Blue, Indigo, Violet);
+}

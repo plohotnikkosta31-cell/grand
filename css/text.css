@@ -1,0 +1,41 @@
+h1,h2{
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+p{
+    font-family: sans-serif;
+    font-size: 12px;
+    line-height: 16px;
+    text-align: justify;
+    text-indent: 16px;
+}
+h3,h4{
+    font-family: sans-serif;
+}
+.fr{
+    border: 1px solid #c8ccd1;
+    float: right;
+    padding: 5px;
+}
+.fr img{
+    width: 300px;
+}
+.fr figcaption{
+    font-family: sans-serif;
+    font-size: 80%;
+}
+a{
+    text-decoration: none;
+}
+a:visited{
+    color: #6a60b0;
+}
+a:hover{
+    text-decoration: underline;
+}
+a:active{
+    color: red;
+}
+ul{
+    list-style: none;
+}

@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Comforter&family=Pacifico&family=Rubik+Bubbles&family=Rubik+Burned&family=Rubik+Distressed&display=swap');
+body{
+    background-color: lightcoral;
+}
+p{
+font-size: 48px;
+color: aqua;
+font-family: "Rubik Bubbles", system-ui; font-weight: 400; font-style: normal;
+font-weight: 400;
+font-style: normal;
+text-align: center;
+}
+ul{
+    font-size: 24px;
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-style: normal;
+    color: darkorchid;
+}
+.l1 li::marker{
+    color: blue;
+    font-size: 1.1m;
+}
+.l2 li{
+    padding-left: 12px;
+}
+.ol{
+margin-left: 75px;
+}
+@counter-style blacknwhite {
+  system: cyclic;
+  symbols: ◆ ◇;
+  suffix: " ";
+}
+ul.l3 {
+  list-style: blacknwhite;
+}
